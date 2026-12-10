@@ -1,5 +1,3 @@
-import java.util.Stack;
-
 import lineales.StackEjemplos;
 
 public class App {

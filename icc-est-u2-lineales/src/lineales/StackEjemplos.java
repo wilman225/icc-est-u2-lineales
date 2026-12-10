@@ -12,31 +12,32 @@ public class StackEjemplos {
         runEjemplo4();
     }
 
-    public boolean mismoTipo(){
-        String l = ("(");
-        String l2 = (")");
-        
-    }
-
-    private void runEjemplo4() {
+    private boolean runEjemplo4() {
         System.out.println("\nE4 -> Validador");
-
-        String c = "[{()}]";
-        Stack s = new Stack();
-        for(char m : c){
-            if(c=="(" || c=="[" || c=="{"){
-                s.push(c);
-            }
-            if(c==")" || c=="]" || c=="}"){
-                u=s.pop();
-            }
-            if (u )
-        }
-
         
+        String c = "(()[])";
+        Stack<Character> s = new Stack<>();
 
-        
-    }
+        for (int i = 0; i < c.length(); i ++) {
+            char ch = c.charAt(i);
+
+            if (ch == '(' || ch == '[') {
+                s.push(ch);
+            }else if (ch == ')' || ch == ']') {
+                if (s.isEmpty()) {
+                    return false;
+                }
+                char u = s.pop();
+                if (ch == ')' && u != '(') {
+                    return false;
+                }
+                if (ch == ']' && u != '[') {
+                    return false;
+                }
+            }
+        } 
+        return s.isEmpty();   
+    } 
 
     private void runEjemplo3() {
         System.out.println("\nE3 -> Stack de Objetos");
