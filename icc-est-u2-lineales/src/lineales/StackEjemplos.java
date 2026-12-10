@@ -2,10 +2,61 @@ package lineales;
 
 import java.util.Stack;
 
+import models.Persona;
+
 public class StackEjemplos {
      public StackEjemplos(){
         runEjemplo1();
         runEjemplo2();
+        runEjemplo3();
+        runEjemplo4();
+    }
+
+    public boolean mismoTipo(){
+        String l = ("(");
+        String l2 = (")");
+        
+    }
+
+    private void runEjemplo4() {
+        System.out.println("\nE4 -> Validador");
+
+        String c = "[{()}]";
+        Stack s = new Stack();
+        for(char m : c){
+            if(c=="(" || c=="[" || c=="{"){
+                s.push(c);
+            }
+            if(c==")" || c=="]" || c=="}"){
+                u=s.pop();
+            }
+            if (u )
+        }
+
+        
+
+        
+    }
+
+    private void runEjemplo3() {
+        System.out.println("\nE3 -> Stack de Objetos");
+        
+        Stack<Persona> stack = new Stack<>();
+        
+        stack.push(new Persona(1, "Juan", 20));
+        stack.push(new Persona(2, "Maria", 22));
+        stack.push(new Persona(3, "Ana", 24));
+        stack.push(new Persona(4, "Pedro", 25));
+        stack.push(new Persona(5, "Juan", 30));
+
+        System.out.println("Pila\t" + stack);
+        Persona p = stack.pop();
+        stack.pop();
+        System.out.println(stack.pop());
+        Persona p2 = stack.peek();
+        stack.push(p);
+        System.out.println("Tamanio\t" + stack.size());
+        
     }
 
     private void runEjemplo1() {
@@ -33,7 +84,7 @@ public class StackEjemplos {
     }
 
     private void runEjemplo2(){
-        System.out.println("\nE2 ->  Stakc");
+        System.out.println("\nE2 ->  Stack");
         
         Stack<Integer> stack = new Stack<>();
 
