@@ -27,7 +27,7 @@ public class StackDemo2 {
     }
 
     public void run() {
-        System.out.println("\n=== Demo 1: Validación de delimitadores ===");
+        System.out.println("\n=== Demo 2: Validación de delimitadores ===");
         String[] inputs = {"([])", "([)]", "", "(", ")", "a{b[c]}"};
         boolean[] expected = {true, false, true, false, false, true};
 
