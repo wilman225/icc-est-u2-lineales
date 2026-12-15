@@ -1,11 +1,11 @@
-package lineales;
+package stacks;
 
 import java.util.Stack;
 
-import models.Persona;
+import models.Person;
 
-public class StackEjemplos {
-     public StackEjemplos(){
+public class StacksEjemplos {
+     public StacksEjemplos(){
         runEjemplo1();
         runEjemplo2();
         runEjemplo3();
@@ -42,19 +42,19 @@ public class StackEjemplos {
     private void runEjemplo3() {
         System.out.println("\nE3 -> Stack de Objetos");
         
-        Stack<Persona> stack = new Stack<>();
+        Stack<Person> stack = new Stack<>();
         
-        stack.push(new Persona(1, "Juan", 20));
-        stack.push(new Persona(2, "Maria", 22));
-        stack.push(new Persona(3, "Ana", 24));
-        stack.push(new Persona(4, "Pedro", 25));
-        stack.push(new Persona(5, "Juan", 30));
+        stack.push(new Person(1, "Juan", 20));
+        stack.push(new Person(2, "Maria", 22));
+        stack.push(new Person(3, "Ana", 24));
+        stack.push(new Person(4, "Pedro", 25));
+        stack.push(new Person(5, "Juan", 30));
 
         System.out.println("Pila\t" + stack);
-        Persona p = stack.pop();
+        Person p = stack.pop();
         stack.pop();
         System.out.println(stack.pop());
-        Persona p2 = stack.peek();
+        Person p2 = stack.peek();
         stack.push(p);
         System.out.println("Tamanio\t" + stack.size());
         
