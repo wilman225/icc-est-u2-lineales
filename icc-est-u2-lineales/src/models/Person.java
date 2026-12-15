@@ -1,6 +1,6 @@
 package models;
 
-public record Persona (
+public record Person (
     int id,
     String nombre,
     int edad){
