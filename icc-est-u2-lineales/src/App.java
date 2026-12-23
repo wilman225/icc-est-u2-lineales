@@ -1,4 +1,7 @@
 
+import models.queue.QueueEjemplos;
+import models.queue.exercises.QueueEjercicio3;
+import models.queue.exercises.QueueExcercises;
 import stacks.StacksEjemplos;
 import stacks.demos.StacksDemos;
 import stacks.exercises.StacksEjercicios;
@@ -12,6 +15,10 @@ public class App {
         StacksEjemplos ejemplos = new StacksEjemplos();
 
         StacksEjercicios ejercicios = new StacksEjercicios();
+
+        //new QueueEjemplos();
+
+        new QueueEjercicio3();
 
 
 
